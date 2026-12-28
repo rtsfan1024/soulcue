@@ -21,6 +21,7 @@
 
 <p>
   <a href="#showcase">Showcase</a> ·
+  <a href="#studio-workstation-preview">Studio UI</a> ·
   <a href="#why-soulcue">Why SoulCue</a> ·
   <a href="#high-level-architecture">Architecture</a> ·
   <a href="#roadmap">Roadmap</a> ·
@@ -40,6 +41,30 @@
 > **早期用户真实作品**：使用 SoulCue 管线端到端制作并完成四轨音画合片（已征得创作者本人同意展示，建议开启声音观看）。
 
 https://github.com/user-attachments/assets/a58b693e-abad-44aa-93c1-06e85b3656f6
+
+---
+
+<a id="studio-workstation-preview"></a>
+## 🖥 Studio Workstation Preview
+
+> Captured from the battle-tested **V1 production workstation** — currently being cleanly rewritten into the open-source **SoulCue V2** (`React 19 + SSE + SQLite WAL`) architecture.
+>
+> *以下截图来自已跑通真实生产的 V1 工作台原型（现正按工业级标准重构为开源 SoulCue V2 React 19 + SSE 架构；内部私有规则与加速参数已脱敏）：*
+
+### 1. Storyline → Dramatic Beat Breakdown & Golden-Window Pacing
+Automatic beat decomposition, audio-mode distribution (dialogue / voiceover / silent action), and audio-contract drift guardrails.
+
+![SoulCue Step 1 - Storyline to Dramatic Beat Breakdown](docs/assets/studio-step1-story.jpg)
+
+### 2. Per-Shot Four-Stem Audio & Vocal Ducking Control
+Independent per-shot controls for voice performance (hot re-roll & take history), spatial Foley SFX with additive vocal ducking, and music/vocal cue insertion.
+
+![SoulCue Step 2 - Four-Stem Audio and Shot Fine-Tuning](docs/assets/studio-step2-stems.jpg)
+
+### 3. Deterministic Stage A/B/C Review, Per-Shot Reroll & Fast CPU Remix
+Stage-level progress tracking, frozen-snapshot drift detection, single-shot seed reroll without re-rendering dialogue or neighboring shots, and **2–3s CPU-only remix** after audio/BGM edits.
+
+![SoulCue Step 3 - Pipeline Review, Drift Guard and Fast CPU Remix](docs/assets/studio-step3-review.jpg)
 
 ---
 
