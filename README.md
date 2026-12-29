@@ -40,7 +40,15 @@
 >
 > **早期用户真实作品**：使用 SoulCue 管线端到端制作并完成四轨音画合片（已征得创作者本人同意展示，建议开启声音观看）。
 
-https://github.com/user-attachments/assets/a58b693e-abad-44aa-93c1-06e85b3656f6
+https://github.com/user-attachments/assets/a071d912-7626-476a-86b0-fbda6dd7639e
+
+<p>
+  <a href="https://www.youtube.com/shorts/R1MehoxvAC0">
+    <img src="https://img.shields.io/badge/YouTube-Watch%20Full%2075s%20HD%20Cut-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Full 75s Cut on YouTube" />
+  </a>
+</p>
+
+> *Above: 16s 1080p high-bitrate preview (inline GitHub playback). Watch the full 75s version in full resolution on [YouTube](https://www.youtube.com/shorts/R1MehoxvAC0)（上方为 16 秒 1080p 高码率首页预览，点击按钮观看 75 秒完整高清版）.*
 
 ---
 
