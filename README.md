@@ -54,17 +54,17 @@ https://github.com/user-attachments/assets/a58b693e-abad-44aa-93c1-06e85b3656f6
 ### 1. Storyline → Dramatic Beat Breakdown & Golden-Window Pacing
 Automatic beat decomposition, audio-mode distribution (dialogue / voiceover / silent action), and audio-contract drift guardrails.
 
-![SoulCue Step 1 - Storyline to Dramatic Beat Breakdown](docs/assets/studio-step1-story.jpg)
+![SoulCue Step 1 - Storyline to Dramatic Beat Breakdown](docs/assets/studio-step1-story.png)
 
 ### 2. Per-Shot Four-Stem Audio & Vocal Ducking Control
 Independent per-shot controls for voice performance (hot re-roll & take history), spatial Foley SFX with additive vocal ducking, and music/vocal cue insertion.
 
-![SoulCue Step 2 - Four-Stem Audio and Shot Fine-Tuning](docs/assets/studio-step2-stems.jpg)
+![SoulCue Step 2 - Four-Stem Audio and Shot Fine-Tuning](docs/assets/studio-step2-stems.png)
 
 ### 3. Deterministic Stage A/B/C Review, Per-Shot Reroll & Fast CPU Remix
 Stage-level progress tracking, frozen-snapshot drift detection, single-shot seed reroll without re-rendering dialogue or neighboring shots, and **2–3s CPU-only remix** after audio/BGM edits.
 
-![SoulCue Step 3 - Pipeline Review, Drift Guard and Fast CPU Remix](docs/assets/studio-step3-review.jpg)
+![SoulCue Step 3 - Pipeline Review, Drift Guard and Fast CPU Remix](docs/assets/studio-step3-review.png)
 
 ---
 
